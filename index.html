@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Auction Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏏 IPL Auction Simulator</h1>
+            <div id="budget-display" class="budget">
+                <span class="budget-label">Budget Remaining:</span>
+                <span id="budget-amount" class="budget-amount">₹100 lakhs</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="available-players-section">
+                <h2>Available Players</h2>
+                <div id="player-list" class="player-list">
+                    <!-- Player cards will be rendered here -->
+                </div>
+            </section>
+
+            <section class="team-section">
+                <h2>My Team</h2>
+                <div id="team-stats" class="team-stats">
+                    <div class="stat">
+                        <span class="stat-label">Players:</span>
+                        <span id="team-count">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Total Spent:</span>
+                        <span id="total-spent">₹0 lakhs</span>
+                    </div>
+                </div>
+                <div id="team-list" class="team-list">
+                    <!-- Purchased players will be rendered here -->
+                </div>
+            </section>
+        </main>
+
+        <div id="bid-modal" class="modal hidden">
+            <div class="modal-content">
+                <h3>Place Your Bid</h3>
+                <div id="bid-player-info" class="bid-player-info">
+                    <!-- Selected player info will be shown here -->
+                </div>
+                <div class="bid-input-group">
+                    <label for="bid-amount">Bid Amount (lakhs):</label>
+                    <input type="number" id="bid-amount" min="0" step="0.5" placeholder="Enter bid amount">
+                </div>
+                <div id="error-message" class="error-message hidden"></div>
+                <div class="modal-actions">
+                    <button id="confirm-bid-btn" class="btn btn-primary">Confirm Bid</button>
+                    <button id="cancel-bid-btn" class="btn btn-secondary">Cancel</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="success-message" class="success-message hidden"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
